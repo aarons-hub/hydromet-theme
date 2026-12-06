@@ -1,1 +1,112 @@
-.wp-block-theme-blocks-custom-pages-loop{margin-block-start:0!important}.wp-block-theme-blocks-custom-pages-loop ul.custom-pages-loop{display:flex;flex-wrap:wrap;margin:0;padding:0}.wp-block-theme-blocks-custom-pages-loop ul.custom-pages-loop li{box-sizing:border-box;display:flex;flex-direction:column;width:100%}.wp-block-theme-blocks-custom-pages-loop ul.custom-pages-loop li a{border:1px solid #ccc;border-radius:10px;display:block;margin:10px;padding:20px;text-decoration:none}.wp-block-theme-blocks-custom-pages-loop ul.custom-pages-loop li a img{border-radius:10px;height:auto;-o-object-fit:cover;object-fit:cover;width:100%}.wp-block-theme-blocks-custom-pages-loop ul.custom-pages-loop li a .custom-pages-loop-content{display:block;margin-top:5px}.wp-block-theme-blocks-custom-pages-loop ul.custom-pages-loop li a .custom-pages-loop-title{display:block;font-size:var(--wp--preset--font-size--small);font-weight:400;line-height:1.3}.wp-block-theme-blocks-custom-pages-loop ul.custom-pages-loop li a .custom-pages-loop-excerpt{display:none;font-size:.9em;line-height:1.5;margin-top:6px;opacity:.85}.wp-block-theme-blocks-custom-pages-loop ul.custom-pages-loop li a .learn-more{background-color:var(--wp--preset--color--custom-black-t-80);border-radius:999px;border-style:solid;border-width:0;color:var(--wp--preset--color--custom-body-colour);display:none;font-family:inherit;font-size:var(--wp--preset--font-size--small);font-style:inherit;font-weight:400;margin-top:1rem;padding:.75rem 1.5rem;width:-moz-fit-content;width:fit-content}.wp-block-theme-blocks-custom-pages-loop.col-2 ul.custom-pages-loop li{width:50%}.wp-block-theme-blocks-custom-pages-loop.col-3 ul.custom-pages-loop li{width:33.33%}.wp-block-theme-blocks-custom-pages-loop.col-3 ul.custom-pages-loop li a img{border-radius:5px}.wp-block-theme-blocks-custom-pages-loop.col-4 ul.custom-pages-loop li{width:25%}.wp-block-theme-blocks-custom-pages-loop.col-5 ul.custom-pages-loop li{width:20%}.wp-block-theme-blocks-custom-pages-loop.img-left ul.custom-pages-loop li a{align-items:flex-start;display:flex;gap:3%}.wp-block-theme-blocks-custom-pages-loop.img-left ul.custom-pages-loop li a img{width:25%}.wp-block-theme-blocks-custom-pages-loop.img-left ul.custom-pages-loop li a .custom-pages-loop-content{margin-top:0;width:68%}.wp-block-theme-blocks-custom-pages-loop.hide-img ul.custom-pages-loop li a{margin-bottom:4px;margin-top:4px}.wp-block-theme-blocks-custom-pages-loop.hide-img ul.custom-pages-loop li a img{display:none}.wp-block-theme-blocks-custom-pages-loop.border-none ul.custom-pages-loop li a{border:1px solid transparent}.wp-block-theme-blocks-custom-pages-loop.show-excerpt ul.custom-pages-loop li a .custom-pages-loop-excerpt{display:block}
+/*!*********************************************************************************************************************************************************************************************************************************************************!*\
+  !*** css ./node_modules/css-loader/dist/cjs.js??ruleSet[1].rules[4].use[1]!./node_modules/postcss-loader/dist/cjs.js??ruleSet[1].rules[4].use[2]!./node_modules/sass-loader/dist/cjs.js??ruleSet[1].rules[4].use[3]!./src/custom-pages-loop/style.scss ***!
+  \*********************************************************************************************************************************************************************************************************************************************************/
+/**
+ * The following styles get applied front-end only.
+ */
+.wp-block-theme-blocks-custom-pages-loop {
+  margin-block-start: 0px !important;
+}
+.wp-block-theme-blocks-custom-pages-loop ul.custom-pages-loop {
+  display: flex;
+  flex-wrap: wrap;
+  padding: 0px;
+  margin: 0px;
+}
+.wp-block-theme-blocks-custom-pages-loop ul.custom-pages-loop li {
+  display: flex;
+  flex-direction: column;
+  width: 100%;
+  box-sizing: border-box;
+}
+.wp-block-theme-blocks-custom-pages-loop ul.custom-pages-loop li a {
+  text-decoration: none;
+  border: 1px solid #ccc;
+  display: block;
+  padding: 20px;
+  margin: 10px;
+  border-radius: 10px;
+}
+.wp-block-theme-blocks-custom-pages-loop ul.custom-pages-loop li a img {
+  width: 100%;
+  height: auto;
+  -o-object-fit: cover;
+     object-fit: cover;
+  border-radius: 10px;
+}
+.wp-block-theme-blocks-custom-pages-loop ul.custom-pages-loop li a .custom-pages-loop-content {
+  display: block;
+  margin-top: 5px;
+}
+.wp-block-theme-blocks-custom-pages-loop ul.custom-pages-loop li a .custom-pages-loop-title {
+  display: block;
+  font-size: var(--wp--preset--font-size--small);
+  font-weight: 400;
+  line-height: 1.3;
+}
+.wp-block-theme-blocks-custom-pages-loop ul.custom-pages-loop li a .custom-pages-loop-excerpt {
+  font-size: 0.9em;
+  line-height: 1.5;
+  margin-top: 6px;
+  opacity: 0.85;
+  display: none;
+}
+.wp-block-theme-blocks-custom-pages-loop ul.custom-pages-loop li a .learn-more {
+  background-color: var(--wp--preset--color--custom-black-t-80);
+  border-radius: 999px;
+  border-width: 0px;
+  border-style: solid;
+  color: var(--wp--preset--color--custom-body-colour);
+  font-family: inherit;
+  font-size: var(--wp--preset--font-size--small);
+  font-style: inherit;
+  font-weight: 400;
+  padding-top: 0.75rem;
+  padding-left: 1.5rem;
+  padding-bottom: 0.75rem;
+  padding-right: 1.5rem;
+  width: -moz-fit-content;
+  width: fit-content;
+  margin-top: 1rem;
+  display: none;
+}
+.wp-block-theme-blocks-custom-pages-loop.col-2 ul.custom-pages-loop li {
+  width: 50%;
+}
+.wp-block-theme-blocks-custom-pages-loop.col-3 ul.custom-pages-loop li {
+  width: 33.33%;
+}
+.wp-block-theme-blocks-custom-pages-loop.col-3 ul.custom-pages-loop li a img {
+  border-radius: 5px;
+}
+.wp-block-theme-blocks-custom-pages-loop.col-4 ul.custom-pages-loop li {
+  width: 25%;
+}
+.wp-block-theme-blocks-custom-pages-loop.col-5 ul.custom-pages-loop li {
+  width: 20%;
+}
+.wp-block-theme-blocks-custom-pages-loop.img-left ul.custom-pages-loop li a {
+  display: flex;
+  align-items: flex-start;
+  gap: 3%;
+}
+.wp-block-theme-blocks-custom-pages-loop.img-left ul.custom-pages-loop li a img {
+  width: 25%;
+}
+.wp-block-theme-blocks-custom-pages-loop.img-left ul.custom-pages-loop li a .custom-pages-loop-content {
+  width: 68%;
+  margin-top: 0px;
+}
+.wp-block-theme-blocks-custom-pages-loop.hide-img ul.custom-pages-loop li a {
+  margin-top: 4px;
+  margin-bottom: 4px;
+}
+.wp-block-theme-blocks-custom-pages-loop.hide-img ul.custom-pages-loop li a img {
+  display: none;
+}
+.wp-block-theme-blocks-custom-pages-loop.border-none ul.custom-pages-loop li a {
+  border: 1px solid transparent;
+}
+.wp-block-theme-blocks-custom-pages-loop.show-excerpt ul.custom-pages-loop li a .custom-pages-loop-excerpt {
+  display: block;
+}
