@@ -1,0 +1,112 @@
+.front-page-testimonials {
+  > .wp-block-query {
+    ul.wp-block-post-template {
+      list-style: none;
+      padding: 0;
+      margin: 0px 0px;
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      gap: 20px;
+      li.wp-block-post {
+        position: relative;
+        box-sizing: border-box;
+        min-height: 100px;
+        flex-basis: 32%;
+        display: flex;
+        flex-direction: column;
+        margin: 0;
+        background-color: var(
+          --wp--preset--color--custom-light-background
+        ) !important;
+        figure.wp-block-post-featured-image {
+          position: absolute;
+          bottom: 20px;
+          left: 29px;
+          margin: 0;
+          width: 100%;
+          max-width: 32px;
+          height: 32px;
+          > img {
+            display: block;
+            width: 100%;
+            height: auto;
+            object-fit: contain !important;
+            object-position: center;
+          }
+        }
+        .wp-block-post-title {
+          position: absolute;
+          bottom: 19px;
+          left: 75px;
+          font-size: var(--wp--preset--font-size--small);
+          font-family: var(--wp--preset--font-family--custom-body);
+          color: var(--wp--preset--color--custom-text-primary);
+          a {
+            color: var(--wp--preset--color--custom-text-primary);
+            &:hover {
+              text-decoration: underline;
+            }
+          }
+          :hover {
+            text-decoration: none;
+          }
+        }
+        .wp-block-post-content {
+          margin: 0 30px 30px 30px;
+          .wp-block-buttons {
+            .wp-block-button {
+              a.wp-block-button__link {
+                padding: 0px;
+                background-color: transparent;
+                color: var(--wp--preset--color--white);
+              }
+            }
+          }
+        }
+        .wp-block-post-excerpt {
+          margin: 0 30px 50px 30px;
+          p.wp-block-post-excerpt__excerpt {
+            margin-bottom: 20px;
+            color: var(--wp--preset--color--custom-text-primary);
+            margin-top: 80px;
+          }
+          p.wp-block-post-excerpt__more-text {
+            display: none;
+            a {
+              color: var(--wp--preset--color--custom-text-primary);
+            }
+          }
+        }
+        &:before {
+          position: absolute;
+          left: 27px;
+          top: 20px;
+          background-image: url("./images/five-stars.png");
+          width: 112px;
+          height: 24px;
+          content: "";
+          background-size: contain;
+          background-repeat: no-repeat;
+        }
+      }
+    }
+  }
+
+  .wp-block-button {
+    position: relative;
+    &:before {
+      color: var(--wp--preset--color--white);
+      content: "\f061";
+      font-family: "Font Awesome 7 Free";
+      font-weight: 900;
+      position: absolute;
+      right: 24px;
+      top: 16px;
+      font-size: 1rem;
+    }
+    a.wp-block-button__link.wp-element-button {
+      padding-right: 60px;
+    }
+  }
+}

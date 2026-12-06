@@ -1,0 +1,23 @@
+{
+  "$schema": "https://schemas.wp.org/trunk/theme.json",
+  "version": 3,
+  "title": "Custom style 2",
+  "slug": "custom-style-2",
+  "blockTypes": ["core/columns", "core/group", "core/column"],
+  "styles": {
+    "border": {},
+    "color": {
+      "background": "var(--wp--preset--color--custom-light-background)",
+      "text": "var(--wp--preset--color--custom-text-primary)"
+    },
+    "css": "& { border-left: 10px solid var(--wp--preset--color--custom-primary); }",
+    "spacing": {
+      "padding": {
+        "top": "var(--wp--preset--spacing--50)",
+        "right": "var(--wp--preset--spacing--50)",
+        "bottom": "var(--wp--preset--spacing--50)",
+        "left": "var(--wp--preset--spacing--50)"
+      }
+    }
+  }
+}

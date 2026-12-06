@@ -1,0 +1,28 @@
+/**
+ * The following styles get applied inside the editor only.
+ */
+
+.section-logos-wrapper {
+  ul.wp-block-post-template {
+    display: flex;
+    list-style: none;
+    margin-left: auto;
+    margin-right: auto;
+    overflow: hidden;
+    padding: 0;
+    li.wp-block-post {
+      display: block;
+      flex-shrink: 0;
+      height: 100%;
+      figure.wp-block-post-featured-image {
+        margin: 0;
+        line-height: 0;
+        img.attachment-post-thumbnail {
+          width: 100%;
+          height: auto;
+          max-width: 238px;
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,44 @@
+/* Theme quicklaunch styles */
+.wp-block-theme-blocks-quicklaunch {
+  ul.custom-quicklaunch {
+    list-style: disc !important;
+    padding-left: 18px !important;
+    h3 {
+      font-size: 18px;
+      margin: 0px;
+      font-weight: 600;
+      a {
+        font-size: 18px !important;
+      }
+    }
+    list-style: none;
+    padding: 0;
+    li {
+      ul.children {
+        list-style: none;
+        padding-left: 15px;
+      }
+      a {
+        font-size: 14px;
+        padding: 5px 15px 5px 5px;
+        display: block;
+        box-sizing: border-box;
+        text-decoration: none;
+        &:hover {
+          margin-left: 0px;
+          text-decoration: underline;
+        }
+      }
+      &.current_page_item {
+        > a {
+          font-weight: 600 !important;
+        }
+      }
+      &.page_item_has_children {
+        ul.children {
+          display: none;
+        }
+      }
+    }
+  }
+}

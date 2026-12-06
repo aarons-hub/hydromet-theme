@@ -1,0 +1,31 @@
+{
+  "name": "custom-system-blocks",
+  "version": "0.1.0",
+  "description": "Example block scaffolded with Create Block tool.",
+  "author": "The WordPress Contributors",
+  "license": "GPL-2.0-or-later",
+  "main": "build/index.js",
+  "scripts": {
+    "build": "npm run sass:style && npm run sass:editor && wp-scripts build --webpack-copy-php --blocks-manifest",
+    "dev": "concurrently \"npm:start\" \"npm:sass:style:watch\" \"npm:sass:editor:watch\"",
+    "format": "wp-scripts format",
+    "lint:css": "wp-scripts lint-style",
+    "lint:js": "wp-scripts lint-js",
+    "packages-update": "wp-scripts packages-update",
+    "plugin-zip": "wp-scripts plugin-zip",
+    "sass:editor": "sass css/editor-style.scss css/editor-style.css",
+    "sass:editor:watch": "sass --watch css/editor-style.scss css/editor-style.css",
+    "sass:style": "sass style.scss style.css",
+    "sass:style:watch": "sass --watch style.scss style.css",
+    "start": "wp-scripts start --webpack-copy-php --blocks-manifest"
+  },
+  "devDependencies": {
+    "@wordpress/scripts": "^31.8.0",
+    "concurrently": "^9.2.1",
+    "sass": "^1.93.2"
+  },
+  "overrides": {
+    "minimatch": "3.1.4",
+    "webpack-dev-server": "5.2.3"
+  }
+}

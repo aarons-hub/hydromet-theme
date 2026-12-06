@@ -1,0 +1,63 @@
+/**
+ * The following styles get applied inside the editor only.
+ */
+.wp-block-theme-blocks-quicklaunch {
+  ul.custom-quicklaunch {
+    h3 {
+      font-size: 18px;
+      margin: 0px;
+      font-weight: 600;
+      a {
+        font-size: 18px !important;
+      }
+    }
+    list-style: none;
+    padding: 0;
+    li {
+      ul.children {
+        list-style: none;
+        padding-left: 15px;
+      }
+      a {
+        font-size: 14px;
+        padding: 5px 15px 5px 0px;
+        display: block;
+        box-sizing: border-box;
+        text-decoration: none;
+        &:hover {
+          margin-left: 0px;
+        }
+      }
+      &.current_page_item {
+        > a {
+          font-weight: 600 !important;
+        }
+      }
+    }
+  }
+}
+
+/* Editor search */
+.custom-search {
+  .wp-block-search__inside-wrapper {
+    background-color: var(--wp--preset--color--custom-grey-two);
+    border: none;
+    border-radius: 8px;
+    input.wp-block-search__input {
+      background: transparent;
+      border: none;
+      font-size: 14px;
+    }
+    button.wp-block-search__button {
+      background: transparent;
+      margin-left: 0;
+      padding-left: 6px;
+      padding-right: 6px;
+      padding-top: 6px;
+      padding-bottom: 6px;
+      svg {
+        fill: #333;
+      }
+    }
+  }
+}

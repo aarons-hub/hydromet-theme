@@ -1,0 +1,107 @@
+.custom-request-quote {
+  #nf-form-3-cont {
+    &.nf-form-cont {
+      background-color: var(--wp--preset--color--custom-grey-seven);
+      border-radius: 20px;
+      padding: 40px;
+      .nf-form-title {
+        h3 {
+          color: var(--wp--preset--color--white);
+          font-family: var(--wp--preset--font-family--sitefont);
+        }
+      }
+      .nf-form-wrap {
+        .nf-form-layout {
+          .nf-before-form-content {
+            nf-section {
+              .nf-form-fields-required {
+                color: var(--wp--preset--color--custom-grey-three);
+                margin-bottom: 20px;
+                .ninja-forms-req-symbol {
+                  color: var(--wp--preset--color--custom-grey-three);
+                }
+              }
+            }
+          }
+          .nf-form-content {
+            nf-fields-wrap {
+              display: flex;
+              justify-content: space-between;
+              gap: 1.5rem;
+              flex-wrap: wrap;
+              nf-field {
+                flex-basis: 100%;
+                .field-wrap {
+                  .nf-field-label {
+                    label {
+                      color: var(--wp--preset--color--white);
+                      font-family: var(--wp--preset--font-family--sitefont);
+                      text-transform: uppercase;
+                      .ninja-forms-req-symbol {
+                        color: var(--wp--preset--color--white);
+                      }
+                    }
+                  }
+                  .nf-field-element {
+                    .ninja-forms-field.nf-element {
+                      background-color: var(--wp--preset--color--white);
+                      border-width: 0;
+                      color: var(--wp--preset--color--custom-grey-seven);
+                      font-family: inherit;
+                      font-size: var(--wp--preset--font-size--medium);
+                      font-style: inherit;
+                      font-weight: 600;
+                      letter-spacing: inherit;
+                      line-height: inherit;
+                      padding-top: 1rem !important;
+                      padding-right: 2.25rem !important;
+                      padding-bottom: 1rem !important;
+                      padding-left: 2.25rem !important;
+                      text-decoration: none;
+                      text-transform: inherit;
+                      box-shadow: none;
+                      cursor: pointer;
+                      border-radius: 10px;
+                    }
+                    input[type="submit"] {
+                      background-color: var(
+                        --wp--preset--color--custom-primary
+                      ) !important;
+                      color: var(--wp--preset--color--white) !important;
+                      border-radius: 100px !important;
+                      &:hover {
+                        background-color: var(
+                          --wp--preset--color--custom-primary
+                        ) !important;
+                      }
+                    }
+                  }
+                }
+              }
+              nf-field:last-child {
+                flex-basis: 100%;
+                .nf-field-element {
+                  text-align: center;
+                }
+              }
+            }
+          }
+          .nf-after-form-content {
+          }
+        }
+        .nf-response-msg {
+          color: var(--wp--preset--color--custom-secondary);
+          font-size: var(--wp--preset--font-size--medium);
+        }
+        .nf-error-required-error {
+          color: var(--wp--preset--color--custom-secondary);
+          font-size: var(--wp--preset--font-size--medium);
+        }
+        .nf-error-msg {
+          color: var(--wp--preset--color--custom-secondary);
+          font-size: var(--wp--preset--font-size--medium);
+        }
+      }
+    }
+  }
+}

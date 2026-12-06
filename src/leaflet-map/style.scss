@@ -1,0 +1,24 @@
+/**
+ * The following styles get applied front-end only.
+ */
+
+.wp-block-theme-blocks-leaflet-map {
+  max-width: 100% !important;
+  .custom-leaflet-map {
+    height: 400px !important;
+    z-index: 0;
+    border-radius: 15px;
+  }
+}
+
+.leaflet-container {
+  font-family: var(--wp--preset--font-family--body) !important;
+}
+
+.leaflet-popup-content {
+  width: 350px !important;
+  p {
+    margin-top: 0 !important;
+    margin-bottom: 0.5em !important;
+  }
+}

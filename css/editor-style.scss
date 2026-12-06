@@ -1,0 +1,96 @@
+// @import url("https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;900&display=swap");
+// @import url("https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css");
+
+.wp-block-button {
+  .wp-block-button__link {
+    text-wrap: nowrap;
+  }
+}
+
+.block-editor-block-list__block.wp-block.wp-block-table {
+  font-size: 13px;
+}
+
+.custom-footer {
+  .footer-inner {
+    max-width: 100% !important;
+    position: relative;
+    .graphic-wrapper {
+      overflow: hidden;
+      position: absolute;
+      top: 0px;
+      right: 0px;
+      width: 600px;
+      height: 100%;
+      .wp-block-image {
+        position: absolute;
+        top: 0;
+        left: 0;
+        margin: 0;
+        padding: 0;
+      }
+      .wp-block-image.graphic {
+        img {
+          height: auto;
+          margin-left: 126px;
+        }
+      }
+      .wp-block-image.logo {
+        top: 276px;
+        left: 290px;
+      }
+    }
+  }
+
+  .wp-block-post-template {
+    .wp-block-post-title {
+      color: var(--wp--preset--color--white);
+      margin-top: 0px;
+      margin-bottom: 12px;
+    }
+    .entry-content {
+      .wp-block-heading {
+        color: var(--wp--preset--color--white);
+        margin-bottom: 4px;
+      }
+      p {
+        margin-top: 2px;
+        margin-bottom: 2px;
+        a {
+          color: var(--wp--preset--color--white);
+        }
+      }
+      .wp-block-post-template {
+        list-style: disc !important;
+        padding-left: 18px;
+        color: var(--wp--preset--color--custom-secondary);
+        .wp-block-post {
+          margin-top: 2px;
+          margin-bottom: 2px;
+          .wp-block-post-title {
+            color: var(--wp--preset--color--white);
+            font-weight: 400;
+            margin-top: 0px;
+            margin-bottom: 12px;
+            margin-left: 8px;
+            a {
+              color: var(--wp--preset--color--white);
+              font-size: var(--wp--preset--font-size--small);
+              font-weight: 400;
+            }
+          }
+        }
+      }
+    }
+    .wp-block-heading {
+      color: var(--wp--preset--color--white);
+      margin-bottom: 4px;
+    }
+  }
+}
+
+.justify-vertical {
+  display: flex;
+  justify-content: space-between;
+  flex-direction: column;
+}

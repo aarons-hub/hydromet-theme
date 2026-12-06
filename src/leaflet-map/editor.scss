@@ -1,0 +1,20 @@
+/**
+ * The following styles get applied inside the editor only.
+ */
+
+.wp-block-theme-blocks-leaflet-map {
+  max-width: 100% !important;
+  position: relative;
+  &:before {
+    content: "Note: Placeholder image. Map only renders in the front-end.";
+    position: absolute;
+    top: 10px;
+    left: 10px;
+  }
+  .custom-leaflet-map {
+    background-image: url("../../images/map-placeholder.jpg");
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-position: center;
+  }
+}

@@ -1,0 +1,1 @@
+document.addEventListener("DOMContentLoaded",function(){"1"===sessionStorage.getItem("globalAlertClosed")?$("#global-alerts").addClass("hide"):$("#global-alerts").removeClass("hide"),$(document).on("click","#close-alert.wp-block-button.close-alert a",function(e){e.preventDefault(),$("#global-alerts").addClass("hide"),sessionStorage.setItem("globalAlertClosed","1")})});

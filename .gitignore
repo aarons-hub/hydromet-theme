@@ -1,0 +1,11 @@
+# Server credentials (never commit)
+.vscode/sftp.json
+
+# Dependencies (reinstall with npm install / composer install)
+node_modules/
+vendor/
+
+# OS / editor clutter
+.DS_Store
+Thumbs.db
+*.log
