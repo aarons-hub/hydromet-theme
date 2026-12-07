@@ -128,3 +128,16 @@ function header_messages_shortcode()
 }
 
 add_shortcode('header_messages', 'header_messages_shortcode');
+
+// The core Shortcode block runs wpautop() over its content, which wraps the
+// inline close <button> in stray <p> tags. Render this shortcode's block raw.
+add_filter('pre_render_block', function ($pre_render, $parsed_block) {
+    if (
+        ($parsed_block['blockName'] ?? '') === 'core/shortcode' &&
+        (str_contains($parsed_block['innerHTML'], '[header_messages]') ||
+            str_contains($parsed_block['innerHTML'], 'header-messages-container'))
+    ) {
+        return do_shortcode($parsed_block['innerHTML']);
+    }
+    return $pre_render;
+}, 10, 2);
