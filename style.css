@@ -810,11 +810,20 @@ ul.downloads-list li a:before {
     min-height: 120px !important;
   }
 }
-.send-for-a-quote .forminator-label {
-  display: none !important;
+.thimble-builder-form-wrapper {
+  border-top: 2px solid var(--wp--preset--color--custom-secondary) !important;
+  border-bottom: 2px solid var(--wp--preset--color--custom-secondary) !important;
+  margin-top: 0;
+  margin-bottom: 2rem;
+  padding: clamp(20px, 3vw, 40px) max(4vw, 16px) !important;
+  padding-right: max(4vw, 16px);
+  padding-left: max(4vw, 16px);
+  padding-right: max(4vw, 16px);
+  padding-left: max(4vw, 16px);
+  padding-right: 0 !important;
+  padding-left: 0 !important;
 }
-
-.forminator-ui.forminator-custom-form.forminator-custom-form-5565.forminator-design--default {
+.thimble-builder-form-wrapper .forminator-design--default {
   margin-top: 40px;
   border-top: 2px solid var(--ink);
   padding-top: 28px;
@@ -824,49 +833,51 @@ ul.downloads-list li a:before {
   row-gap: 16px;
   align-items: start;
 }
-.forminator-ui.forminator-custom-form.forminator-custom-form-5565.forminator-design--default > .forminator-row,
-.forminator-ui.forminator-custom-form.forminator-custom-form-5565.forminator-design--default > .forminator-response-message {
+.thimble-builder-form-wrapper .forminator-design--default > .forminator-row,
+.thimble-builder-form-wrapper .forminator-design--default > .forminator-response-message {
   grid-column: span 1;
   margin: 0 !important;
 }
-.forminator-ui.forminator-custom-form.forminator-custom-form-5565.forminator-design--default .forminator-row > .forminator-col {
+.thimble-builder-form-wrapper .forminator-design--default .forminator-row > .forminator-col {
   width: 100%;
   max-width: 100%;
   flex: 1 1 100%;
   padding: 0;
   margin: 0;
 }
-.forminator-ui.forminator-custom-form.forminator-custom-form-5565.forminator-design--default > .forminator-row:has(.send-for-a-quote) {
+.thimble-builder-form-wrapper .forminator-design--default > .forminator-row:has(.send-for-a-quote) {
   grid-column: 1;
   grid-row: 1/span 6;
   padding-right: 28px;
 }
-.forminator-ui.forminator-custom-form.forminator-custom-form-5565.forminator-design--default > .forminator-response-message,
-.forminator-ui.forminator-custom-form.forminator-custom-form-5565.forminator-design--default > .forminator-row:has(.forminator-field-textarea),
-.forminator-ui.forminator-custom-form.forminator-custom-form-5565.forminator-design--default > .forminator-row:has(.forminator-field-upload),
-.forminator-ui.forminator-custom-form.forminator-custom-form-5565.forminator-design--default > .forminator-row-last {
+.thimble-builder-form-wrapper .forminator-design--default > .forminator-response-message,
+.thimble-builder-form-wrapper .forminator-design--default > .forminator-row:has(.forminator-field-textarea),
+.thimble-builder-form-wrapper .forminator-design--default > .forminator-row:has(.forminator-field-upload),
+.thimble-builder-form-wrapper .forminator-design--default > .forminator-row-last {
   grid-column: 2/-1;
 }
-.forminator-ui.forminator-custom-form.forminator-custom-form-5565.forminator-design--default > .forminator-row.forminator-hidden {
+.thimble-builder-form-wrapper .forminator-design--default > .forminator-row.forminator-hidden {
   display: none;
 }
 @media (max-width: 782px) {
-  .forminator-ui.forminator-custom-form.forminator-custom-form-5565.forminator-design--default {
+  .thimble-builder-form-wrapper .forminator-design--default {
     grid-template-columns: minmax(0, 1fr);
   }
-  .forminator-ui.forminator-custom-form.forminator-custom-form-5565.forminator-design--default > .forminator-row,
-  .forminator-ui.forminator-custom-form.forminator-custom-form-5565.forminator-design--default > .forminator-row:has(.send-for-a-quote),
-  .forminator-ui.forminator-custom-form.forminator-custom-form-5565.forminator-design--default > .forminator-response-message,
-  .forminator-ui.forminator-custom-form.forminator-custom-form-5565.forminator-design--default > .forminator-row:has(.forminator-field-textarea),
-  .forminator-ui.forminator-custom-form.forminator-custom-form-5565.forminator-design--default > .forminator-row:has(.forminator-field-upload),
-  .forminator-ui.forminator-custom-form.forminator-custom-form-5565.forminator-design--default > .forminator-row-last {
+  .thimble-builder-form-wrapper .forminator-design--default > .forminator-row,
+  .thimble-builder-form-wrapper .forminator-design--default > .forminator-row:has(.send-for-a-quote),
+  .thimble-builder-form-wrapper .forminator-design--default > .forminator-response-message,
+  .thimble-builder-form-wrapper .forminator-design--default > .forminator-row:has(.forminator-field-textarea),
+  .thimble-builder-form-wrapper .forminator-design--default > .forminator-row:has(.forminator-field-upload),
+  .thimble-builder-form-wrapper .forminator-design--default > .forminator-row-last {
     grid-column: 1;
     grid-row: auto;
     padding-right: 0;
   }
 }
-
-.forminator-button-submit.thimble-btn {
+.thimble-builder-form-wrapper .send-for-a-quote .forminator-label {
+  display: none !important;
+}
+.thimble-builder-form-wrapper .forminator-button-submit.thimble-btn {
   margin-top: 1rem !important;
   background-color: var(--wp--preset--color--custom-secondary);
   color: var(--wp--preset--color--white);
@@ -880,8 +891,7 @@ ul.downloads-list li a:before {
   padding: calc(0.667em + 8px) calc(1.333em + 10px) !important;
   text-decoration: none !important;
 }
-
-.thimble-upload-btn .forminator-button-upload {
+.thimble-builder-form-wrapper .thimble-upload-btn .forminator-button-upload {
   font-size: var(--wp--preset--font-size--small) !important;
   padding-top: 0.75rem !important;
   padding-right: 2rem !important;
@@ -892,35 +902,20 @@ ul.downloads-list li a:before {
   padding: calc(0.667em + 2px) calc(1.333em + 2px) !important;
   text-decoration: none !important;
 }
-
-.forminator-ui.forminator-custom-form[data-design=default] .forminator-input,
-.forminator-ui.forminator-design--default .forminator-textarea {
+.thimble-builder-form-wrapper .forminator-ui.forminator-custom-form[data-design=default] .forminator-input,
+.thimble-builder-form-wrapper .forminator-ui.forminator-design--default .forminator-textarea {
   border: 1px solid #d9dfe4;
   border-radius: 4px;
 }
-
-.forminator-field-upload.forminator-col.thimble-upload-btn .forminator-field {
+.thimble-builder-form-wrapper .forminator-field-upload.forminator-col.thimble-upload-btn .forminator-field {
   flex-direction: row !important;
   align-content: center;
   align-items: center;
   gap: 25px;
 }
-
-.forminator-ui.forminator-custom-form.forminator-design--default.forminator_ajax.forminator-initialized {
-  border-top: 2px solid var(--wp--preset--color--custom-secondary) !important;
-  border-bottom: 2px solid var(--wp--preset--color--custom-secondary) !important;
-  margin-top: 0;
-  margin-bottom: 2rem;
-  padding: clamp(20px, 3vw, 40px) max(4vw, 16px) !important;
-  padding-right: max(4vw, 16px);
-  padding-left: max(4vw, 16px);
-  padding-right: 0 !important;
-  padding-left: 0 !important;
-}
-
-.forminator-ui#forminator-module-5565.forminator-design--default .forminator-label {
-  font-size: clamp(14px, 0.875rem + (1vw - 3.2px) * 0.156, 16px);
-  font-weight: 400;
+.thimble-builder-form-wrapper .forminator-field .forminator-label {
+  font-size: clamp(14px, 0.875rem + (1vw - 3.2px) * 0.156, 16px) !important;
+  font-weight: 400 !important;
 }
 
 /*# sourceMappingURL=style.css.map */
