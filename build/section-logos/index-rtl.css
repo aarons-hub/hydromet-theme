@@ -1,1 +1,28 @@
-.section-logos-wrapper ul.wp-block-post-template{display:flex;list-style:none;margin-right:auto;margin-left:auto;overflow:hidden;padding:0}.section-logos-wrapper ul.wp-block-post-template li.wp-block-post{display:block;flex-shrink:0;height:100%}.section-logos-wrapper ul.wp-block-post-template li.wp-block-post figure.wp-block-post-featured-image{line-height:0;margin:0}.section-logos-wrapper ul.wp-block-post-template li.wp-block-post figure.wp-block-post-featured-image img.attachment-post-thumbnail{height:auto;max-width:238px;width:100%}
+/*!******************************************************************************************************************************************************************************************************************************************************!*\
+  !*** css ./node_modules/css-loader/dist/cjs.js??ruleSet[1].rules[4].use[1]!./node_modules/postcss-loader/dist/cjs.js??ruleSet[1].rules[4].use[2]!./node_modules/sass-loader/dist/cjs.js??ruleSet[1].rules[4].use[3]!./src/section-logos/editor.scss ***!
+  \******************************************************************************************************************************************************************************************************************************************************/
+/**
+ * The following styles get applied inside the editor only.
+ */
+.section-logos-wrapper ul.wp-block-post-template {
+  display: flex;
+  list-style: none;
+  margin-right: auto;
+  margin-left: auto;
+  overflow: hidden;
+  padding: 0;
+}
+.section-logos-wrapper ul.wp-block-post-template li.wp-block-post {
+  display: block;
+  flex-shrink: 0;
+  height: 100%;
+}
+.section-logos-wrapper ul.wp-block-post-template li.wp-block-post figure.wp-block-post-featured-image {
+  margin: 0;
+  line-height: 0;
+}
+.section-logos-wrapper ul.wp-block-post-template li.wp-block-post figure.wp-block-post-featured-image img.attachment-post-thumbnail {
+  width: 100%;
+  height: auto;
+  max-width: 238px;
+}

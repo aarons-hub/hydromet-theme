@@ -1,1 +1,41 @@
-.wp-block-theme-blocks-quicklaunch ul.custom-quicklaunch{list-style:disc!important;padding-right:18px!important}.wp-block-theme-blocks-quicklaunch ul.custom-quicklaunch h3{font-size:18px;font-weight:600;margin:0}.wp-block-theme-blocks-quicklaunch ul.custom-quicklaunch h3 a{font-size:18px!important}.wp-block-theme-blocks-quicklaunch ul.custom-quicklaunch{list-style:none;padding:0}.wp-block-theme-blocks-quicklaunch ul.custom-quicklaunch li ul.children{list-style:none;padding-right:15px}.wp-block-theme-blocks-quicklaunch ul.custom-quicklaunch li a{box-sizing:border-box;display:block;font-size:14px;padding:5px 5px 5px 15px;text-decoration:none}.wp-block-theme-blocks-quicklaunch ul.custom-quicklaunch li a:hover{margin-right:0;text-decoration:underline}.wp-block-theme-blocks-quicklaunch ul.custom-quicklaunch li.current_page_item>a{font-weight:600!important}.wp-block-theme-blocks-quicklaunch ul.custom-quicklaunch li.page_item_has_children ul.children{display:none}
+/*!***************************************************************************************************************************************************************************************************************************************************!*\
+  !*** css ./node_modules/css-loader/dist/cjs.js??ruleSet[1].rules[4].use[1]!./node_modules/postcss-loader/dist/cjs.js??ruleSet[1].rules[4].use[2]!./node_modules/sass-loader/dist/cjs.js??ruleSet[1].rules[4].use[3]!./src/quicklaunch/style.scss ***!
+  \***************************************************************************************************************************************************************************************************************************************************/
+/* Theme quicklaunch styles */
+.wp-block-theme-blocks-quicklaunch ul.custom-quicklaunch {
+  list-style: disc !important;
+  padding-right: 18px !important;
+}
+.wp-block-theme-blocks-quicklaunch ul.custom-quicklaunch h3 {
+  font-size: 18px;
+  margin: 0px;
+  font-weight: 600;
+}
+.wp-block-theme-blocks-quicklaunch ul.custom-quicklaunch h3 a {
+  font-size: 18px !important;
+}
+.wp-block-theme-blocks-quicklaunch ul.custom-quicklaunch {
+  list-style: none;
+  padding: 0;
+}
+.wp-block-theme-blocks-quicklaunch ul.custom-quicklaunch li ul.children {
+  list-style: none;
+  padding-right: 15px;
+}
+.wp-block-theme-blocks-quicklaunch ul.custom-quicklaunch li a {
+  font-size: 14px;
+  padding: 5px 5px 5px 15px;
+  display: block;
+  box-sizing: border-box;
+  text-decoration: none;
+}
+.wp-block-theme-blocks-quicklaunch ul.custom-quicklaunch li a:hover {
+  margin-right: 0px;
+  text-decoration: underline;
+}
+.wp-block-theme-blocks-quicklaunch ul.custom-quicklaunch li.current_page_item > a {
+  font-weight: 600 !important;
+}
+.wp-block-theme-blocks-quicklaunch ul.custom-quicklaunch li.page_item_has_children ul.children {
+  display: none;
+}
