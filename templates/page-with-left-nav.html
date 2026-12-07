@@ -1,0 +1,45 @@
+<!-- wp:template-part {"slug":"header","tagName":"header"} /-->
+
+<!-- wp:group {"tagName":"main","style":{"spacing":{"margin":{"top":"0","bottom":"0"}}},"layout":{"type":"constrained"}} -->
+<main class="wp-block-group" style="margin-top:0;margin-bottom:0"><!-- wp:breadcrumbs /-->
+
+<!-- wp:columns {"style":{"spacing":{"padding":{"top":"var:preset|spacing|30","bottom":"var:preset|spacing|50","left":"0","right":"0"}}}} -->
+<div class="wp-block-columns" style="padding-top:var(--wp--preset--spacing--30);padding-right:0;padding-bottom:var(--wp--preset--spacing--50);padding-left:0"><!-- wp:column {"width":"25%","className":"left-column","anchor":"left-column"} -->
+<div class="wp-block-column left-column" style="flex-basis:25%" id="left-column"><!-- wp:search {"label":"Search","showLabel":false,"placeholder":"Search site...","buttonText":"Search","buttonPosition":"button-inside","buttonUseIcon":true,"className":"custom-search","style":{"spacing":{"margin":{"bottom":"var:preset|spacing|40"}}}} /-->
+
+<!-- wp:group {"className":"left-col-group","layout":{"type":"constrained"},"anchor":"left-col-group"} -->
+<div id="left-col-group" class="wp-block-group left-col-group"><!-- wp:group {"className":"sticky-group","layout":{"type":"constrained"},"anchor":"sticky-group"} -->
+<div id="sticky-group" class="wp-block-group sticky-group"><!-- wp:group {"className":"left-col-quicklaunch","style":{"border":{"radius":{"topLeft":"20px","topRight":"20px","bottomLeft":"20px","bottomRight":"20px"}},"spacing":{"padding":{"top":"var:preset|spacing|20","bottom":"var:preset|spacing|20","left":"var:preset|spacing|40","right":"var:preset|spacing|40"}}},"backgroundColor":"custom-grey-two","layout":{"type":"constrained"},"anchor":"left-col-quicklaunch"} -->
+<div id="left-col-quicklaunch" class="wp-block-group left-col-quicklaunch has-custom-grey-two-background-color has-background" style="border-top-left-radius:20px;border-top-right-radius:20px;border-bottom-left-radius:20px;border-bottom-right-radius:20px;padding-top:var(--wp--preset--spacing--20);padding-right:var(--wp--preset--spacing--40);padding-bottom:var(--wp--preset--spacing--20);padding-left:var(--wp--preset--spacing--40)"><!-- wp:theme-blocks/quicklaunch /--></div>
+<!-- /wp:group -->
+
+<!-- wp:group {"className":"product-form","style":{"border":{"radius":{"topLeft":"20px","topRight":"20px","bottomLeft":"20px","bottomRight":"20px"}}},"layout":{"type":"constrained"},"anchor":"product-form"} -->
+<div id="product-form" class="wp-block-group product-form" style="border-top-left-radius:20px;border-top-right-radius:20px;border-bottom-left-radius:20px;border-bottom-right-radius:20px"><!-- wp:buttons -->
+<div class="wp-block-buttons"><!-- wp:button {"width":100,"className":"enquire-btn","anchor":"enquire-btn"} -->
+<div class="wp-block-button has-custom-width wp-block-button__width-100 enquire-btn" id="enquire-btn"><a class="wp-block-button__link wp-element-button">Enquire about this</a></div>
+<!-- /wp:button --></div>
+<!-- /wp:buttons -->
+
+<!-- wp:shortcode -->
+[ninja_form id=2]
+<!-- /wp:shortcode --></div>
+<!-- /wp:group --></div>
+<!-- /wp:group --></div>
+<!-- /wp:group --></div>
+<!-- /wp:column -->
+
+<!-- wp:column {"width":"75%","className":"right-column","anchor":"right-column"} -->
+<div class="wp-block-column right-column" style="flex-basis:75%" id="right-column"><!-- wp:post-title {"textAlign":"left","level":1,"style":{"spacing":{"margin":{"bottom":"var:preset|spacing|30"},"padding":{"left":"0"}}},"fontSize":"x-large"} /-->
+
+<!-- wp:post-content {"align":"full","layout":{"type":"default"}} /-->
+
+<!-- wp:group {"style":{"spacing":{"padding":{"left":"0","top":"var:preset|spacing|40"}}},"layout":{"type":"constrained"}} -->
+<div class="wp-block-group" style="padding-top:var(--wp--preset--spacing--40);padding-left:0"><!-- wp:shortcode -->
+[grouped_scf_file_links]
+<!-- /wp:shortcode --></div>
+<!-- /wp:group --></div>
+<!-- /wp:column --></div>
+<!-- /wp:columns --></main>
+<!-- /wp:group -->
+
+<!-- wp:template-part {"slug":"footer","tagName":"footer"} /-->
