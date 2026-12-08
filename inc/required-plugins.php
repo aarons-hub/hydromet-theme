@@ -15,11 +15,6 @@ function custom_register_required_plugins()
             'required' => false,
         ),
         array(
-            'name' => 'Ninja Forms',
-            'slug' => 'ninja-forms',
-            'required' => false,
-        ),
-        array(
             'name' => 'Secure Custom Fields',
             'slug' => 'secure-custom-fields',
             'required' => false,
