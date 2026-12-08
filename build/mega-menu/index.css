@@ -80,15 +80,18 @@
 .custom-mega-menu-wrapper ul.wp-block-navigation.mega-menu-items .mega-menu-item .mega-menu-content {
   display: none;
 }
+.default-mega-menu .wp-block-heading,
 .custom-about-us-menu .wp-block-heading,
 .custom-products-menu .wp-block-heading {
   color: var(--wp--preset--color--custom-text-primary);
 }
+.default-mega-menu .wp-block-post-template .wp-block-post,
 .custom-about-us-menu .wp-block-post-template .wp-block-post,
 .custom-products-menu .wp-block-post-template .wp-block-post {
   margin-top: 10px;
   margin-bottom: 10px;
 }
+.default-mega-menu .wp-block-post-template .wp-block-post .wp-block-post-featured-image img,
 .custom-about-us-menu .wp-block-post-template .wp-block-post .wp-block-post-featured-image img,
 .custom-products-menu .wp-block-post-template .wp-block-post .wp-block-post-featured-image img {
   border: 1px solid var(--wp--preset--color--custom-primary-light);
@@ -96,6 +99,7 @@
   max-width: 100px;
   max-height: 100px;
 }
+.default-mega-menu .wp-block-post-template .wp-block-post .wp-block-post-title,
 .custom-about-us-menu .wp-block-post-template .wp-block-post .wp-block-post-title,
 .custom-products-menu .wp-block-post-template .wp-block-post .wp-block-post-title {
   margin-top: 4px;
@@ -103,6 +107,7 @@
   margin-block-start: 0;
   margin-block-end: 0;
 }
+.default-mega-menu .wp-block-post-template .wp-block-post .wp-block-post-title a,
 .custom-about-us-menu .wp-block-post-template .wp-block-post .wp-block-post-title a,
 .custom-products-menu .wp-block-post-template .wp-block-post .wp-block-post-title a {
   font-size: 14px;
