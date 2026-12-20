@@ -21,13 +21,14 @@
     gap: 30px;
     .mega-menu-item {
       a.theme-mega-menu-link {
+        color: inherit;
         text-decoration: none;
         .wp-block-navigation-item__label {
           font-weight: 400;
           font-size: 16px;
           font-family: var(--wp--preset--font-family--custom-body);
           pointer-events: none;
-          color: var(--wp--preset--color--white);
+          color: inherit;
         }
         &:hover {
           text-decoration: underline;
@@ -38,6 +39,7 @@
         }
       }
       .mega-menu-button {
+        color: inherit;
         outline-offset: 4px;
         cursor: pointer;
         display: block;
@@ -49,7 +51,7 @@
           font-size: 16px;
           font-family: var(--wp--preset--font-family--custom-body);
           pointer-events: none;
-          color: var(--wp--preset--color--white);
+          color: inherit;
         }
         &:hover {
           text-decoration: underline;
@@ -69,7 +71,7 @@
             height: 8px;
             fill: none;
             path {
-              stroke: var(--wp--preset--color--white);
+              stroke: currentColor;
               stroke-width: 1px;
             }
           }
